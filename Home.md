@@ -6,7 +6,7 @@ Can people contribute changes?To create a paragraph, simply create a block of te
 If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
 
 Do we have syntax highlight?
-```
+```python
 from ete3 import Tree
 for n in Tree("mytree.new"):
   print n.name
